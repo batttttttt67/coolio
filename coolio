@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>About Me - BATL</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        background: #0a0a0a;
+        font-family: Arial, Helvetica, sans-serif;
+        color: #fff;
+    }
+
+    /* Floating Music Player */
+    .music-player {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: rgba(0,0,0,0.35);
+        padding: 12px 16px;
+        border-radius: 14px;
+        backdrop-filter: blur(10px);
+        box-shadow: 0 0 15px #00aaff90;
+        z-index: 9999;
+    }
+
+    .about-container {
+        max-width: 800px;
+        margin: 80px auto;
+        padding: 30px;
+        background: rgba(20, 20, 20, 0.7);
+        border-radius: 18px;
+        box-shadow: 0 0 25px #00aaff80;
+        backdrop-filter: blur(10px);
+        animation: fadeIn 1.3s ease;
+    }
+
+    .about-title {
+        font-size: 38px;
+        font-weight: 800;
+        color: #00aaff;
+        text-shadow: 0 0 12px #00aaff;
+        margin-bottom: 15px;
+        text-align: center;
+    }
+
+    .about-text {
+        font-size: 18px;
+        line-height: 1.7;
+        text-align: center;
+        color: #e6e6e6;
+    }
+
+    .link-btns {
+        margin-top: 25px;
+        display: flex;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .btn {
+        padding: 10px 18px;
+        background: #00aaff;
+        color: #000;
+        border: none;
+        border-radius: 8px;
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        text-decoration: none;
+        transition: 0.2s;
+        box-shadow: 0 0 10px #00aaff90;
+    }
+
+    .btn:hover {
+        background: #0090d0;
+        box-shadow: 0 0 18px #00aaff;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to   { opacity: 1; transform: translateY(0); }
+    }
+</style>
+</head>
+<body>
+
+<!-- Floating Music Player -->
+<div class="music-player">
+    <audio id="bgm" src="/music/wine-and-dine.mp3" autoplay loop controls></audio>
+</div>
+
+<!-- Hidden autoplay version (optional—delete if you only want the player) -->
+<!--
+<audio id="bgm-auto" src="/music/wine-and-dine.mp3" loop muted autoplay></audio>
+<script>
+    document.addEventListener("click", () => {
+        const audio = document.getElementById("bgm-auto");
+        audio.muted = false;
+        audio.volume = 0.45;
+    }, { once: true });
+</script>
+-->
+
+<div class="about-container">
+    <div class="about-title">👋 About Me</div>
+
+    <div class="about-text">
+        Hey, I’m <strong>bat</strong>
+        I build tools, code random ideas, mess with VR mods, and keep leveling up
+        in C#, Python, and anything else I find fun.
+
+        <br><br>
+
+        When I’m not coding, I’m chilling, playing VR, raging at bugs,
+        or just trying to get better every day.
+
+        <br><br>
+        More cool stuff coming soon 👀
+    </div>
+
+    <div class="link-btns">
+        <a class="btn" href="https://discord.gg/e7gGm4udXg" target="_blank">Discord</a>
+        <a class="btn" href="https://www.tiktok.com/@geekahh69" target="_blank">TikTok</a>
+        
+    </div>
+</div>
+
+</body>
+</html>
